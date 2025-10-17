@@ -1,0 +1,1 @@
+osmosis --read-pbf eastern-zone-251014.osm.pbf --bounding-polygon file=paschim_medinipur.poly completeWays=yes clipIncompleteEntities=true --tf accept-ways highway=* --used-node  --write-xml highway_eastern_india_clean_pm.osm
